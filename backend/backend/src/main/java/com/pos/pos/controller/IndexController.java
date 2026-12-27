@@ -5,6 +5,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 
 @Controller
 public class IndexController {
+    //Index controller for avoid 404 not found error
     @RequestMapping(value={
             "",
             "/",
